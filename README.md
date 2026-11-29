@@ -94,24 +94,14 @@ sequenceDiagram
 | Databases | MySQL, PostgreSQL, Flyway |
 | Tooling | Maven, Lombok, MapStruct, Springdoc OpenAPI, Spring Boot Actuator |
  
-## 📋 API Endpoints
+## 📋 API Documentation
  
-All requests go through the gateway at `http://localhost:8086`.
- 
-| Resource | Endpoints |
-| --- | --- |
-| Books | `GET` `POST` `/books` · `GET` `PATCH` `DELETE` `/books/{id}` |
-| Authors | `GET` `POST` `/authors` · `GET` `PATCH` `DELETE` `/authors/{id}` |
-| Categories | `GET` `POST` `/categories` · `GET` `PATCH` `DELETE` `/categories/{id}` |
-| Publishers | `GET` `POST` `/publishers` · `GET` `PATCH` `DELETE` `/publishers/{id}` |
-| Borrowers | `GET` `POST` `/borrowers` · `GET` `PATCH` `DELETE` `/borrowers/{id}` |
-| Borrow Records | `GET` `POST` `/borrow-records` · `GET` `PATCH` `DELETE` `/borrow-records/{id}` |
-| Borrowing | `POST` `/borrow-records/borrow` · `POST` `/borrow-records/{id}/return` |
- 
-Full request and response schemas are available in Swagger UI:
+Each business service exposes interactive API documentation with Swagger UI:
  
 - Book Service: `http://localhost:8081/swagger-ui.html`
 - Borrower Service: `http://localhost:8082/swagger-ui.html`
+All client requests go through the API Gateway at `http://localhost:8086`.
+ 
 ## ▶️ Getting Started
  
 ### Prerequisites

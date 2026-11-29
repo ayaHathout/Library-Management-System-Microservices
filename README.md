@@ -100,6 +100,7 @@ Each business service exposes interactive API documentation with Swagger UI:
  
 - Book Service: `http://localhost:8081/swagger-ui.html`
 - Borrower Service: `http://localhost:8082/swagger-ui.html`
+
 All client requests go through the API Gateway at `http://localhost:8086`.
  
 ## ▶️ Getting Started

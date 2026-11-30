@@ -167,9 +167,6 @@ Library-Management-System-Microservices
 - [ ] Event-driven notifications with RabbitMQ
 - [ ] Docker Compose setup to run the whole system with one command
 - [ ] CI pipeline with GitHub Actions
-## 📄 License
- 
-This project is licensed under the [MIT License](LICENSE).
  
 ## 👩‍💻 Author
  

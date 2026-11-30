@@ -17,7 +17,7 @@
 
 ## 📖 Overview
  
-This project migrates the [Library Management System Monolith](https://github.com/ayaHathout/LibraryManagementSystem) into independently deployable microservices. Each business service owns its own database, services find each other through Eureka, configuration is served centrally from a Git repository, and all client traffic enters through a single API Gateway.
+This project migrates the [Library Management System Monolith](https://github.com/ayaHathout/Library-Management-System-Monolith.git) into independently deployable microservices. Each business service owns its own database, services find each other through Eureka, configuration is served centrally from a Git repository, and all client traffic enters through a single API Gateway.
  
 ## 🏗️ Architecture
  

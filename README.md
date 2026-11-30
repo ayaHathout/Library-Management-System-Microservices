@@ -1,6 +1,6 @@
 <div align="center">
   
-# 📚 Library-Management-System-Microservices
+# 📚 Library Management System — Microservices
 
 **A distributed library management backend built with Spring Boot and Spring Cloud, re-architected from a monolithic application.**
  
